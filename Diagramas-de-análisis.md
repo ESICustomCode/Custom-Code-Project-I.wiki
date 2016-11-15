@@ -1,4 +1,5 @@
 * Iniciar Radar (Iteración 1):
+https://docs.google.com/document/d/1Di3LrqQVk9g0V1__e3-rNRf_cTkRShVtLEOmvm_cWHs/edit
 * Apagar Radar (Iteración 2):
 * Capturar Matrícula (Iteración 3):
 * Apertura de Expediente (Iteración 4):
