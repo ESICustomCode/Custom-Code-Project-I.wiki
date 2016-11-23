@@ -5,6 +5,8 @@ https://docs.google.com/document/d/1dxzXsSG97TRX7ZKpj_WlvRxAzCUByCSdCOg61rHzJOI/
 https://docs.google.com/document/d/1TBZLxyPalclDJHGwup4RPEti9z0h_a37b_BjTrtuoK4/edit
 
 * Capturar Matrícula (Iteración 3):
+https://docs.google.com/document/d/13lpz58WL86HBT3NhfMsUIco10Py7XbW7__jvAghhL5U/edit
+
 * Apertura de Expediente (Iteración 4):
 * Sanción de conductor (Iteración 5):
 * Pago sanción (Iteración 6):
