@@ -8,6 +8,8 @@ https://docs.google.com/document/d/1TBZLxyPalclDJHGwup4RPEti9z0h_a37b_BjTrtuoK4/
 https://docs.google.com/document/d/13lpz58WL86HBT3NhfMsUIco10Py7XbW7__jvAghhL5U/edit
 
 * Apertura de Expediente (Iteración 4):
+https://docs.google.com/document/d/1XiEImZJauzbW4BVOFvR2LQVOC5-9um3obx-O-PhAC3E/edit
+
 * Sanción de conductor (Iteración 5):
 * Pago sanción (Iteración 6):
 * Cambio de propietario (Iteración 7):
