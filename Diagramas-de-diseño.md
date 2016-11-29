@@ -11,5 +11,7 @@ https://docs.google.com/document/d/13lpz58WL86HBT3NhfMsUIco10Py7XbW7__jvAghhL5U/
 https://docs.google.com/document/d/1XiEImZJauzbW4BVOFvR2LQVOC5-9um3obx-O-PhAC3E/edit
 
 * Sanción de conductor (Iteración 5):
+https://docs.google.com/document/d/1IMmfs_CbpNSNFTEG0DEep0grh0_nrV2Du2GolqGxVyY/edit
+
 * Pago sanción (Iteración 6):
 * Cambio de propietario (Iteración 7):
