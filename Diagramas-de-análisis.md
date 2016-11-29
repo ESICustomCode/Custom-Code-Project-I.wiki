@@ -11,3 +11,4 @@ https://docs.google.com/document/d/1K5XV1ngh-Y_rwquviC40ONHYSvF3BOD3_VBAfD2tlPI/
 * Pago sanción (Iteración 6):
 https://docs.google.com/document/d/15uBv5MZPXFeiV5egMIr_NpMBRTtGw6RbiK24LjgSSn8/edit
 * Cambio de propietario (Iteración 7):
+https://docs.google.com/document/d/1Ztw0VVcU0FEb2qXf2_sAyEJ-GCre7ggOZwYWlPuc8GI/edit
