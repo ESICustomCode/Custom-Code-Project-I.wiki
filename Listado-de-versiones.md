@@ -1,0 +1,1 @@
+Aquí puedes observar un listado de las versiones que se han generado en cada iteración del proyecto:https://docs.google.com/document/d/1yWp5E-x_O2Di6tRELkeZiHOTlRU-6bPtCFCgeWBcTJI/edit?usp=sharing
