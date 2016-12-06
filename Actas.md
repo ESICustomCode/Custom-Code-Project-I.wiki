@@ -24,3 +24,6 @@ https://docs.google.com/document/d/1hHTNTRpMQOBcbGWAZkttlr1XtamIZcvcyIJMXTl47kg/
 
 * Reunión 9:
 https://docs.google.com/document/d/1iYQFxJ_7RLZXhCjgF2UfMoT-QvzTfa0-D-pT2dCDD0M/edit
+
+* Reunión 10:
+https://docs.google.com/document/d/1COo5YBFZqFy7PKssfA0hEQzufikaDCQuKthItp2kU04/edit
