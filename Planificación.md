@@ -9,7 +9,6 @@ https://docs.google.com/document/d/1h4UNuiYIg5ZivBb9A92NAxszpv5nKQBUfNTW-Mb0Os4/
 2. Planificación real:
 * Planificación en Project y Diagrama de Gantt:
 
-
 * Coste salarial de los trabajadores del Proyecto:
 
 
