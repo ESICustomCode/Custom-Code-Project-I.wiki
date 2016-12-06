@@ -17,3 +17,4 @@ https://docs.google.com/document/d/1IMmfs_CbpNSNFTEG0DEep0grh0_nrV2Du2GolqGxVyY/
 https://docs.google.com/document/d/1YacH_pk1Qi3dqLQY7Hx-TcrTtzahbgipzrawtedQbW0/edit
 
 * Cambio de propietario (Iteración 7):
+https://docs.google.com/document/d/1wFRUVLQ8ywr23MgoYDWnShlvw58gLVIf4Rdm5j-xcBM/edit
