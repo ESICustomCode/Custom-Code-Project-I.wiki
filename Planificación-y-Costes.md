@@ -10,7 +10,7 @@ _**PLANIFICACIÓN REAL:**_
 * Planificación en Project y Diagrama de Gantt:
 https://docs.google.com/document/d/1oXjiIqf34ar22VKnbqq7UpGipZ4pKe1c7aTlsG4fI1A/edit
 
-* Coste salarial de los trabajadores del Proyecto:
+* Coste total del Proyecto:
 https://docs.google.com/document/d/16lw06BxLOLPkjt6VkLXG1tkTFPXSJUJDjbmu_6L3pyY/edit
 
 
